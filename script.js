@@ -1,4 +1,20 @@
-document.addEventListener("DOMContentLoaded", () => {
+async function loadSVGs() {
+    const placeholders = document.querySelectorAll(".svg-load");
+    const promises = Array.from(placeholders).map(async (el) => {
+        try {
+            const response = await fetch(el.dataset.src);
+            const svgText = await response.text();
+            el.innerHTML = svgText;
+        } catch (error) {
+            console.error(`Error loading SVG from ${el.dataset.src}:`, error);
+        }
+    });
+    await Promise.all(promises);
+}
+
+document.addEventListener("DOMContentLoaded", async () => {
+    await loadSVGs();
+
     gsap.registerPlugin(ScrollTrigger);
     const lenis = new Lenis();
     lenis.on("scroll", ScrollTrigger.update);
