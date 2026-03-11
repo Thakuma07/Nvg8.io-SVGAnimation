@@ -2,6 +2,7 @@
 
 A high-fidelity recreation of the smooth, scroll-driven SVG animations found on [nvg8.io](https://nvg8.io/). This project focuses on capturing the premium aesthetic, fluid motion, and complex path-reveal sequences of the original site.
 
+<img width="1920" height="1080" alt="Screenshot 2026-03-11 112428" src="https://github.com/user-attachments/assets/855296af-0832-462b-b72c-605e05109a01" />
 
 
 ## 🚀 Project Status: Core Ready
